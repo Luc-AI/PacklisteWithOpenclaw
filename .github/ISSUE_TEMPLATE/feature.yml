@@ -1,0 +1,49 @@
+name: Feature Request
+description: Request a new feature or enhancement
+title: "[Feature] "
+labels: ["feature", "openclaw", "spec-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Feature Request
+        Describe the feature you'd like to see implemented.
+        
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What should this feature do?
+      placeholder: "As a user, I want to..."
+    validations:
+      required: true
+      
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & Use Case
+      description: Why is this feature needed? What problem does it solve?
+      placeholder: "This will help users to..."
+    validations:
+      required: true
+      
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: How do we know when this feature is complete?
+      placeholder: |
+        - [ ] User can do X
+        - [ ] System responds with Y
+        - [ ] Edge case Z is handled
+    validations:
+      required: false
+      
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes
+      description: Any technical considerations, constraints, or references?
+      placeholder: "Similar to feature X in app Y..."
+    validations:
+      required: false
